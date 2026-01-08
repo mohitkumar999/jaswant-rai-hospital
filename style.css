@@ -1,0 +1,39 @@
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px; /* Offset for sticky header */
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 10px;
+}
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+::-webkit-scrollbar-thumb {
+    background: #0d9488; /* Tailwind Teal-600 */
+    border-radius: 5px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #0f766e;
+}
+
+/* Animations */
+.dept-card {
+    transition: all 0.3s ease;
+}
+
+/* Mobile Menu Animation */
+#mobile-menu {
+    transition: max-height 0.3s ease-in-out;
+}
+
+/* Add to style.css */
+#reviews .bg-medical-900\/50 {
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+#reviews .bg-medical-900\/50:hover {
+    transform: translateY(-5px);
+    background-color: rgba(15, 118, 110, 0.4); /* Slightly lighter teal */
+}
